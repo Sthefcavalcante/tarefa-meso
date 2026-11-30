@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WRF-ARW 08/08/2026 — Piraí do Sul / PR (FSC7116)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; --rose:#f87171; --emerald:#34d399; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.6 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:24px; }
+main { max-width:1180px; margin:0 auto; display:grid; gap:22px; }
+.hero, section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 26px; }
+h1 { margin:0 0 8px; font-size:28px; }
+h2 { margin:0 0 14px; font-size:20px; color:var(--cyan); border-bottom:1px solid var(--border); padding-bottom:6px; }
+h3 { margin:14px 0 8px; font-size:16.5px; color:var(--amber); }
+.badge { display:inline-block; background:#1e293b; border:1px solid var(--amber); color:var(--amber); padding:3px 10px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:10px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-top:14px; }
+.kpi { background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:12px 14px; }
+.kpi b { display:block; font-size:22px; color:var(--cyan); }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; }
+.grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px; }
+figure img { width:100%; border-radius:6px; display:block; }
+figcaption { margin-top:6px; font-size:13.5px; color:var(--muted); }
+table { width:100%; border-collapse:collapse; background:#0f172a; border-radius:8px; overflow:hidden; margin-top:8px; }
+th, td { border:1px solid var(--border); padding:8px 10px; font-size:14px; vertical-align:top; }
+th { background:#1e293b; color:var(--cyan); text-align:left; }
+.abas { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.btn3d { background:#0f172a; color:var(--txt); border:1px solid var(--border); border-radius:6px; padding:6px 12px; cursor:pointer; font:inherit; font-size:14px; }
+.btn3d.ativo { background:#0284c7; border-color:var(--cyan); font-weight:700; }
+iframe { width:100%; height:620px; border:1px solid var(--border); border-radius:8px; background:#fff; }
+a { color:var(--cyan); text-decoration:none; font-weight:600; }
+a:hover { text-decoration:underline; }
+code { background:#0f172a; padding:2px 5px; border-radius:4px; color:var(--amber); font-size:13.5px; }
+.links { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+.links a { background:#0f172a; border:1px solid var(--border); padding:8px 13px; border-radius:8px; font-size:14px; }
+.links a.destaque { border-color:var(--cyan); background:#0c223f; }
+.destaque-box { background:#0f172a; border-left:4px solid var(--cyan); padding:12px 16px; border-radius:6px; margin-bottom:14px; }
+ul { margin:8px 0 0; padding-left:20px; }
+li { margin-bottom:6px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <span class="badge">UFSC • FSC7116 Meteorologia de Mesoescala • Seminário Final (Parte 2: WRF-ARW 3D)</span>
+    <h1>Simulação WRF-ARW — Piraí do Sul / PR (08/08/2026)</h1>
+    <p>Estudo numérico em convecção explícita (<code>18 / 6 / 2 km</code>) com esquema <b>Milbrandt-Yau 2 momentos</b> (<code>mp_physics = 9</code>) focado em <b>Piraí do Sul – PR</b> (<code>-24,526°S, -49,949°W</code>) e abrangendo Paraná e Santa Catarina entre <b>07/08 12Z</b> e <b>09/08 00Z</b> (<code>36 h</code>).</p>
+    <div class="kpis">
+      <div class="kpi"><span>Pico REFL_10CM (22:30Z)</span><b>79,9 dBZ</b><small>a 118,1 km SSW de Piraí do Sul</small></div>
+      <div class="kpi"><span>Ascendente Máxima (W)</span><b>25,2 m/s</b><small>centro de massa: 24,97 m/s (142,4 km)</small></div>
+      <div class="kpi"><span>QGRAUP / QHAIL / SLW</span><b>8,78 / 4,43 / 7,70</b><small>máximos em g/kg no d03 (2 km)</small></div>
+      <div class="kpi"><span>Chuva / HAILCAST Solo</span><b>77,2 mm / 28,1 mm</b><small>Piraí do Sul: 21,6 mm / 0,0 mm</small></div>
+    </div>
+    <div class="links">
+      <a class="destaque" href="apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf">Apresentação PDF (10 Slides)</a>
+      <a href="apresentacao/apresentacao_wrf_piraidosul_08ago2026.pptx">Slides (.pptx)</a>
+      <a href="apresentacao_parte2.html">Apresentação Web Interativa</a>
+      <a href="RELATORIO_RODADA.md">RELATORIO_RODADA.md</a>
+      <a href="wps/namelist.wps">namelist.wps</a>
+      <a href="rodadas/r1_piraidosul_08ago2026/namelist.input">namelist.input</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>1. O Caso Estudado e Contexto de Mesoescala</h2>
+    <div class="destaque-box">
+      <b>Episódio de 08/08/2026 (Piraí do Sul – PR e SC):</b> Simulação de <code>36 horas</code> contínuas (<code>2026-08-07 12:00 UTC</code> a <code>2026-08-09 00:00 UTC</code>) no VLab/UFSC com <code>WRF-ARW V4.6.0</code> em <code>16</code> núcleos MPI, utilizando aninhamento triplo focado nos planaltos do Paraná e Santa Catarina para diagnosticar correntes ascendentes explícitas, geração de água super-resfriada (<code>SLW</code>), graupel (<code>QGRAUP</code>), granizo (<code>QHAIL</code>) e potencial de queda de granizo no solo (<code>HAILCAST</code>).
+    </div>
+    <ul>
+      <li><b>Região-alvo:</b> Piraí do Sul (<code>-24,526°S, -49,949°W</code>), situada sobre o planalto paranaense em transição orográfica complexa.</li>
+      <li><b>Horário intermediário (<code>08/08 12:00 UTC</code>):</b> células convectivas já presentes no <code>d03</code> com pico de <b>56,2 dBZ</b>.</li>
+      <li><b>Pico máximo do evento (<code>08/08 22:30:03 UTC</code>):</b> sistemas convectivos organizados atingem <b>79,87 dBZ</b> e velocidades verticais de <b>25,23 m/s</b> sobre o centro-sul do domínio <code>d03</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Domínios Aninhados (WPS) e Configuração Física Justificada</h2>
+    <div class="grid2">
+      <figure>
+        <img src="figuras/dominios.png" alt="Domínios WRF 18/6/2 km">
+        <figcaption>Aninhamento triplo Lambert (<code>18 / 6 / 2 km</code>; <code>82×82</code>, <code>151×151</code> e <code>151×169</code> pontos) centrado em <code>(-26,0°S, -51,0°W)</code> cobrindo PR e SC com foco em Piraí do Sul (estrela vermelha).</figcaption>
+      </figure>
+      <figure>
+        <img src="figuras/serie_temporal.png" alt="Série temporal d03">
+        <figcaption>Evolução no <code>d03</code> (2 km) entre <code>07/08 12Z</code> e <code>09/08 00Z</code>: <code>REFL_10CM</code>, <code>W</code>, <code>QGRAUP</code> e <code>QHAIL</code> (linha pontilhada em <code>08/08 12Z</code>; máximo severo às <code>22:30 UTC</code>).</figcaption>
+      </figure>
+    </div>
+
+    <h3>Tabela de Configuração e Justificativas (<code>r1_piraidosul_08ago2026</code>)</h3>
+    <table>
+      <thead>
+        <tr><th>Componente</th><th>Opção na <code>namelist</code></th><th>Justificativa Física e Numérica</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><b>Modelo / Ambiente</b></td><td><code>WRF-ARW V4.6.0</code> • <code>16</code> núcleos MPI</td><td>Compilação WRF-Chem executando apenas meteorologia no VLab/UFSC; conclusão com <code>SUCCESS COMPLETE WRF</code>.</td></tr>
+        <tr><td><b>Dados de Entrada / Janela</b></td><td><b>ERA5</b> horário (<code>interval_seconds = 3600</code>)<br><code>07/08 12Z</code> → <code>09/08 00Z</code> (<code>36 h</code>)</td><td><code>33</code> níveis de pressão e <code>4</code> níveis de solo horários; garante spin-up longo (<code>12–24 h</code>) e saídas de <code>30 min</code> no <code>d03</code> (<code>73</code> passos).</td></tr>
+        <tr><td><b>Domínios</b></td><td><code>max_dom = 3</code> (razão <code>1:3</code>)<br><code>18 / 6 / 2 km</code> • <code>45</code> níveis até <code>50 hPa</code></td><td><code>d02</code> (<code>6 km</code>) cobre 100% de PR e SC; <code>d03</code> (<code>2 km</code>, <code>151×169</code>) resolve explicitamente as tempestades e a orografia paranaense.</td></tr>
+        <tr><td><b>Microfísica</b></td><td><code>mp_physics = 9, 9, 9</code><br>(Milbrandt-Yau 2 momentos)</td><td>Prevê razão de mistura e concentração numérica, separando explicitamente graupel (<code>QGRAUP</code>) e granizo (<code>QHAIL</code>).</td></tr>
+        <tr><td><b>Cumulus</b></td><td><code>cu_physics = 3, 0, 0</code></td><td>Grell-Freitas apenas no <code>d01</code> (<code>18 km</code>); <b>desligado</b> em <code>d02</code> (<code>6 km</code>) e <code>d03</code> (<code>2 km</code>) para convecção explícita.</td></tr>
+        <tr><td><b>CLP e Superfície</b></td><td><code>bl_pbl_physics = 1</code> (YSU)<br><code>sf_sfclay_physics = 1</code> (MM5)<br><code>sf_surface_physics = 2</code> (Noah LSM)</td><td>Representa mistura na camada limite e fluxos turbulentos superfície–atmosfera sobre o relevo do planalto.</td></tr>
+        <tr><td><b>Radiação e Diagnósticos</b></td><td><code>ra_lw/sw_physics = 4</code> (RRTMG)<br><code>do_radar_ref = 1</code> • <code>hailcast_opt = 0,0,1</code></td><td>RRTMG com interação de nuvens (<code>icloud = 1</code>), refletividade equivalente <code>REFL_10CM</code> e diâmetro máximo de granizo no solo (<code>HAILCAST_DIAM_MAX</code>).</td></tr>
+        <tr><td><b>Passo de Tempo</b></td><td><code>use_adaptive_time_step = .true.</code><br><code>target_cfl = 1.2</code> • <code>epssm = 0.2, 0.2, 0.5</code></td><td>Mantém estabilidade numérica durante ascendentes de <code>25 m/s</code> e escoamento sobre terreno íngreme.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. Visualização 3D por Hidrometeoro (<code>z = (PH + PHB)/9,81</code>)</h2>
+    <p>Todas as figuras 3D estáticas abaixo foram geradas no pico convectivo (<b>08/08/2026 22:30:03 UTC</b>) com altura geopotencial real no centro da célula, <b>exagero vertical 3×</b>, o mesmo ângulo de câmera, cores fixas por hidrometeoro e limiares explícitos.</p>
+    <div class="grid4">
+      <figure><img src="figuras/3d_QCLOUD.png" alt="3D QCLOUD"><figcaption>Nuvem (<code>QCLOUD</code> ≥ 0,10 g/kg) — máx 4,004 g/kg a 5,05 km</figcaption></figure>
+      <figure><img src="figuras/3d_QRAIN.png" alt="3D QRAIN"><figcaption>Chuva (<code>QRAIN</code> ≥ 0,50 g/kg) — máx 8,298 g/kg a 5,00 km</figcaption></figure>
+      <figure><img src="figuras/3d_QICE.png" alt="3D QICE"><figcaption>Gelo (<code>QICE</code> ≥ 0,05 g/kg) — máx 1,422 g/kg a 10,33 km</figcaption></figure>
+      <figure><img src="figuras/3d_QSNOW.png" alt="3D QSNOW"><figcaption>Neve (<code>QSNOW</code> ≥ 0,10 g/kg) — máx 1,826 g/kg a 8,01 km</figcaption></figure>
+      <figure><img src="figuras/3d_QGRAUP.png" alt="3D QGRAUP"><figcaption>Graupel (<code>QGRAUP</code> ≥ 0,50 g/kg) — máx 8,778 g/kg a 12,08 km</figcaption></figure>
+      <figure><img src="figuras/3d_QHAIL.png" alt="3D QHAIL"><figcaption>Granizo (<code>QHAIL</code> ≥ 0,10 g/kg) — máx 4,433 g/kg a 3,04 km</figcaption></figure>
+      <figure><img src="figuras/3d_SLW.png" alt="3D SLW"><figcaption>SLW (<code>QCLOUD+QRAIN</code>, T &lt; 0 °C ≥ 0,20 g/kg) — máx 7,697 g/kg</figcaption></figure>
+      <figure><img src="figuras/3d_todos.png" alt="3D Todos"><figcaption>Todos os 7 campos combinados em 3D + SLW</figcaption></figure>
+    </div>
+
+    <h3>Explorador 3D Interativo (Plotly Isosurface)</h3>
+    <div class="abas">
+      <button type="button" onclick="troca3d('todos', this)" class="btn3d ativo">Todos + SLW</button>
+      <button type="button" onclick="troca3d('QCLOUD', this)" class="btn3d">QCLOUD</button>
+      <button type="button" onclick="troca3d('QRAIN', this)" class="btn3d">QRAIN</button>
+      <button type="button" onclick="troca3d('QICE', this)" class="btn3d">QICE</button>
+      <button type="button" onclick="troca3d('QSNOW', this)" class="btn3d">QSNOW</button>
+      <button type="button" onclick="troca3d('QGRAUP', this)" class="btn3d">QGRAUP</button>
+      <button type="button" onclick="troca3d('QHAIL', this)" class="btn3d">QHAIL</button>
+      <button type="button" onclick="troca3d('SLW', this)" class="btn3d">SLW</button>
+    </div>
+    <iframe id="frame3d" src="3d/todos.html" title="Hidrometeoros 3D Interativos"></iframe>
+  </section>
+
+  <section>
+    <h2>4. Corte Vertical e Tabela Auditada dos Hidrometeoros (22:30 UTC)</h2>
+    <div class="grid2">
+      <figure>
+        <img src="figuras/corte_vertical.png" alt="Corte vertical pela célula mais vigorosa">
+        <figcaption>Corte vertical oeste–leste no núcleo de <code>W</code> máx (<b>24,97 m/s</b> no centro de massa) às <code>22:30 UTC</code>, destacando <code>QGRAUP</code>, <code>QHAIL</code> descendo até baixos níveis, contornos de <code>SLW</code> e isotermas de <b>0 °C</b> (<code>5,19 km</code>), <b>−20 °C</b> (<code>8,42 km</code>) e <b>−40 °C</b> (<code>10,49 km</code>).</figcaption>
+      </figure>
+      <div>
+        <table>
+          <thead><tr><th>Hidrometeoro</th><th style="text-align:right">Máx (g/kg)</th><th style="text-align:right">z (km)</th><th style="text-align:right">T (°C)</th><th style="text-align:right">P (hPa)</th><th style="text-align:right">Limiar 3D</th></tr></thead>
+          <tbody>
+            <tr><td><code>QCLOUD</code> — Nuvem</td><td style="text-align:right"><b>4,004</b></td><td style="text-align:right">5,05</td><td style="text-align:right">-1,4</td><td style="text-align:right">550,3</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>QRAIN</code> — Chuva</td><td style="text-align:right"><b>8,298</b></td><td style="text-align:right">5,00</td><td style="text-align:right">+1,1</td><td style="text-align:right">552,4</td><td style="text-align:right">0,50</td></tr>
+            <tr><td><code>QICE</code> — Gelo</td><td style="text-align:right"><b>1,422</b></td><td style="text-align:right">10,33</td><td style="text-align:right">-38,0</td><td style="text-align:right">268,6</td><td style="text-align:right">0,05</td></tr>
+            <tr><td><code>QSNOW</code> — Neve</td><td style="text-align:right"><b>1,826</b></td><td style="text-align:right">8,01</td><td style="text-align:right">-21,7</td><td style="text-align:right">373,3</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>QGRAUP</code> — Graupel</td><td style="text-align:right"><b>8,778</b></td><td style="text-align:right">12,08</td><td style="text-align:right">-49,6</td><td style="text-align:right">207,5</td><td style="text-align:right">0,50</td></tr>
+            <tr><td><code>QHAIL</code> — Granizo</td><td style="text-align:right"><b>4,433</b></td><td style="text-align:right">3,04</td><td style="text-align:right">+8,5</td><td style="text-align:right">704,1</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>SLW</code> — Água Super-resfriada</td><td style="text-align:right"><b>7,697</b></td><td style="text-align:right">5,59</td><td style="text-align:right">-2,2</td><td style="text-align:right">512,7</td><td style="text-align:right">0,20</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Refletividade Composta, Precipitação e HAILCAST</h2>
+    <div class="grid2">
+      <figure>
+        <img src="figuras/refletividade.png" alt="Refletividade composta 12Z e 22:30Z">
+        <figcaption><code>REFL_10CM</code> máxima na coluna em <code>08/08 12:00 UTC</code> (<b>56,2 dBZ</b>) e no pico de intensidade em <code>08/08 22:30 UTC</code> (<b>79,87 dBZ</b> a <code>118,1 km</code> SSW de Piraí do Sul).</figcaption>
+      </figure>
+      <figure>
+        <img src="figuras/chuva_granizo_d03.png" alt="Chuva acumulada e HAILCAST">
+        <figcaption>Chuva acumulada total no <code>d03</code> (máx <b>77,19 mm</b>; Piraí do Sul <b>21,55 mm</b>) e <code>HAILCAST_DIAM_MAX</code> (máx <b>28,09 mm</b> no centro-sul do <code>d03</code>; <b>0,00 mm</b> em Piraí do Sul).</figcaption>
+      </figure>
+    </div>
+    <table>
+      <thead><tr><th>Diagnóstico no <code>d03</code> (2 km)</th><th>Valor no Pico / Máximo do <code>d03</code></th><th>Valor em Piraí do Sul (<code>-24,526°, -49,949°</code>)</th></tr></thead>
+      <tbody>
+        <tr><td>Refletividade máxima (<code>REFL_10CM</code>, <code>22:30Z</code>)</td><td><b>79,87 dBZ</b> em <code>(-25,513°, -50,382°)</code></td><td>A <b>118,1 km</b> NNE do centro de máxima refletividade</td></tr>
+        <tr><td>Corrente ascendente máxima (<code>W</code>, <code>22:30Z</code>)</td><td><b>25,23 m/s</b> (<code>24,97 m/s</code> massa) em <code>(-25,046°, -51,238°)</code></td><td>A <b>142,4 km</b> ENE do núcleo de máxima ascendente</td></tr>
+        <tr><td>Isoterma de <code>0 °C</code> (<code>22:30Z</code>)</td><td><b>5,19 km</b> no núcleo de <code>W</code> máx</td><td><b>4,49 km</b> sobre a coluna de Piraí do Sul</td></tr>
+        <tr><td>Chuva acumulada (<code>36 h</code>)</td><td><b>77,19 mm</b> em <code>(-25,067°, -48,895°)</code></td><td><b>21,55 mm</b></td></tr>
+        <tr><td>Granizo em superfície (<code>HAILCAST_DIAM_MAX</code>)</td><td><b>28,09 mm</b> em <code>(-25,820°, -51,080°)</code></td><td><b>0,00 mm</b></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>6. Análise Física, Limitações e Reprodutibilidade</h2>
+    <ul>
+      <li><b>Deslocamento espacial das células mais severas:</b> os núcleos extremos de <code>REFL_10CM</code> (<code>79,87 dBZ</code>) e de granizo no solo (<code>HAILCAST = 28,09 mm</code>) formaram-se cerca de <code>118–142 km</code> a sudoeste/sul-sudoeste de Piraí do Sul, refletindo a sensibilidade da iniciação convectiva às condições iniciais ERA5 e à interação com a topografia do planalto centro-sul do PR.</li>
+      <li><b>Acreção de SLW e geração de graupel/granizo:</b> a corrente ascendente intensa (<code>25,23 m/s</code>) elevou gotículas de nuvem e chuva acima do nível de congelamento, produzindo <b>7,697 g/kg</b> de <code>SLW</code> a <code>5,59 km</code> (<code>-2,2 °C</code>) e sustentando <b>8,778 g/kg</b> de <code>QGRAUP</code> em altos níveis (<code>12,08 km</code>, <code>-49,6 °C</code>) e <b>4,433 g/kg</b> de <code>QHAIL</code>.</li>
+      <li><b>Fusão na camada quente vs sobrevivência ao solo:</b> apesar da isoterma de <code>0 °C</code> relativamente alta (<code>4,49 km</code> em Piraí do Sul e <code>5,19 km</code> no núcleo), com máximo de <code>QHAIL</code> já em plena fusão a <code>3,04 km</code> (<code>+8,5 °C</code>), as células mais organizadas do centro-sul do <code>d03</code> conseguiram precipitar granizo significativo até a superfície (<code>28,09 mm</code> no HAILCAST).</li>
+      <li><b>Convecção explícita e carregamento de hidrometeoros (Emanuel 1994):</b> a resolução de <code>2 km</code> (<code>cu_physics = 0</code>) representou explicitamente a coexistência de carga de chuva (<code>8,298 g/kg</code>), graupel e granizo modulando a flutuabilidade da parcela como no processo reversível de Emanuel (1994), enquanto o esquema de 2 momentos (<code>D⁶</code>) amplifica picos pontuais de refletividade.</li>
+    </ul>
+
+    <h3>Arquivos de Configuração, Scripts e Reprodutibilidade</h3>
+    <div class="links">
+      <a href="wps/namelist.wps">wps/namelist.wps</a>
+      <a href="rodadas/r1_piraidosul_08ago2026/namelist.input">rodadas/.../namelist.input</a>
+      <a href="RELATORIO_RODADA.md">RELATORIO_RODADA.md</a>
+      <a href="dados/metricas_wrf_piraidosul_08ago2026.json">dados/metricas_wrf_piraidosul_08ago2026.json</a>
+      <a href="dados/tabela_maximos.csv">dados/tabela_maximos.csv</a>
+      <a href="scripts/gerar_apresentacao_wrf_piraidosul_08ago2026.py">scripts/gerar_apresentacao_wrf_piraidosul_08ago2026.py</a>
+      <a href="sessoes/README.md">sessoes/README.md</a>
+      <a href="apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf">apresentacao_wrf_piraidosul_08ago2026.pdf</a>
+    </div>
+  </section>
+</main>
+<script>
+function troca3d(nome, btn) {
+  document.getElementById('frame3d').src = '3d/' + nome + '.html';
+  document.querySelectorAll('.btn3d').forEach(b => b.classList.remove('ativo'));
+  btn.classList.add('ativo');
+}
+</script>
+</body>
+</html>

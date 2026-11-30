@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parte 2: WRF Piraí do Sul – PR (08/08/2026)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font:17px/1.5 system-ui,sans-serif; }
+.barra { position:sticky; top:0; display:flex; align-items:center; gap:10px; padding:10px 18px; background:var(--card); border-bottom:1px solid var(--border); }
+.barra .titulo { font-weight:700; margin-right:auto; color:var(--cyan); }
+.barra button, .barra a { font:inherit; font-size:14px; color:var(--txt); background:#1e293b; border:1px solid var(--border); border-radius:6px; padding:5px 11px; cursor:pointer; text-decoration:none; }
+main { max-width:1240px; margin:16px auto; padding:0 16px; }
+.slide { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 26px; min-height:78vh; display:flex; flex-direction:column; gap:14px; }
+.slide[hidden] { display:none; }
+header { display:flex; justify-content:space-between; border-bottom:2px solid var(--cyan); padding-bottom:10px; }
+.num { margin:0; color:var(--amber); font-weight:700; font-size:14px; }
+h2 { margin:2px 0 0; font-size:26px; }
+.tempo { color:var(--amber); font-weight:700; }
+.duas { display:grid; grid-template-columns:1fr 1.15fr; gap:20px; align-items:center; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px; }
+figure img { width:100%; border-radius:6px; display:block; }
+figcaption { font-size:13.5px; color:var(--muted); margin-top:6px; }
+code { background:#0f172a; padding:2px 5px; border-radius:4px; color:var(--amber); }
+a { color:var(--cyan); }
+</style>
+</head>
+<body>
+<nav class="barra">
+  <span class="titulo">FSC7116 — Parte 2: WRF Piraí do Sul / PR (08/08/2026)</span>
+  <button id="ant">◀ Anterior</button>
+  <span id="ind">1 / 10</span>
+  <button id="prox">Próximo ▶</button>
+  <a href="apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf">Slides PDF</a>
+  <a href="index.html">Página GitHub Pages</a>
+</nav>
+<main>
+  <section class="slide" id="s1"><header><div><p class="num">Slide 1/10</p><h2>1/10 — O Caso Estudado: Piraí do Sul / PR (08/08/2026)</h2></div><p class="tempo">00 a 02 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Alvo:</b> Piraí do Sul – PR (<code>-24,526°S, -49,949°W</code>) e região PR/SC.</li><li><b>Janela WRF V4.6.0:</b> <code>07/08 12Z → 09/08 00Z</code> (<code>36 h</code>) em <code>16</code> núcleos MPI no VLab (<code>SUCCESS COMPLETE WRF</code>).</li><li><b>Pico severo (d03, 2 km):</b> <code>22:30:03 UTC</code> com <b>79,87 dBZ</b> e <b>W = 25,23 m/s</b>.</li></ul></div><figure><img src="figuras/dominios.png" alt="Domínios Piraí do Sul 18/6/2 km"><figcaption>Domínios aninhados 18 / 6 / 2 km cobrindo PR e SC com foco em Piraí do Sul.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s2"><header><div><p class="num">Slide 2/10</p><h2>2/10 — Contexto do Evento Severo e Orografia</h2></div><p class="tempo">02 a 04 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Topografia complexa:</b> planalto paranaense (~900–1100 m) e escarpa da Serra do Mar modulam a convecção.</li><li><b>Evolução:</b> <code>56,2 dBZ</code> às <code>12:00 UTC</code> intensificando até <code>79,87 dBZ</code> às <code>22:30 UTC</code>.</li><li><b>Isoterma 0 °C (22:30Z):</b> <code>4,49 km</code> em Piraí do Sul e <code>5,19 km</code> no núcleo de W máx.</li></ul></div><figure><img src="figuras/dominios.png" alt="Relevo HGT_M e domínios"><figcaption>Altimetria HGT_M e posicionamento das grades aninhadas.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s3"><header><div><p class="num">Slide 3/10</p><h2>3/10 — Grade e Domínios Aninhados (WPS)</h2></div><p class="tempo">04 a 06 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>d01 (18 km, 82×82):</b> escala sinótica e contorno com ERA5 horário.</li><li><b>d02 (6 km, 151×151):</b> Paraná e Santa Catarina completos.</li><li><b>d03 (2 km, 151×169):</b> convecção explícita com <code>45</code> níveis η até <code>50 hPa</code> e saídas de <code>30 min</code>.</li></ul></div><figure><img src="figuras/dominios.png" alt="Grades WPS 18/6/2 km"><figcaption>Aninhamento Lambert 1:3 com folga &gt; 50 km no d03.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s4"><header><div><p class="num">Slide 4/10</p><h2>4/10 — Física Escolhida (namelist.input)</h2></div><p class="tempo">06 a 08 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Microfísica (mp_physics = 9):</b> Milbrandt-Yau 2 momentos separando <code>QGRAUP</code> e <code>QHAIL</code>.</li><li><b>Cumulus (cu_physics = 3, 0, 0):</b> Grell-Freitas só no d01; desligado em d02 e d03.</li><li><b>CLP / Radiação / Diagnósticos:</b> YSU (1), MM5 (1), Noah (2), RRTMG (4/4), <code>do_radar_ref = 1</code>, <code>hailcast_opt = 0,0,1</code> e passo adaptativo.</li></ul></div><figure><img src="figuras/serie_temporal.png" alt="Série temporal d03"><figcaption>Evolução de REFL_10CM, W, QGRAUP e QHAIL no domínio d03.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s5"><header><div><p class="num">Slide 5/10</p><h2>5/10 — Hidrometeoros 3D (z = (PH + PHB)/9,81)</h2></div><p class="tempo">08 a 11 min</p></header><div class="corpo"><div class="duas"><div><ul><li>Isosuperfícies 3D às <code>22:30 UTC</code> (exagero vertical 3×, mesmo ponto de vista e limiares fixos).</li><li>Coexistência de chuva baixa (<code>QRAIN</code>), <code>SLW</code> (7,70 g/kg), núcleo de <code>QHAIL</code> (4,43 g/kg), <code>QGRAUP</code> (8,78 g/kg) e bigorna de <code>QICE</code>/<code>QSNOW</code>.</li></ul></div><figure><img src="figuras/3d_todos.png" alt="3D Todos Combinados"><figcaption>Todos os 7 hidrometeoros combinados + SLW (exploração interativa em 3d/*.html).</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s6"><header><div><p class="num">Slide 6/10</p><h2>6/10 — Corte Vertical e Máximos Auditados (22:30Z)</h2></div><p class="tempo">11 a 13 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>QGRAUP máx:</b> <code>8,778 g/kg</code> a <code>12,08 km</code> (<code>-49,6 °C</code>).</li><li><b>SLW máx:</b> <code>7,697 g/kg</code> a <code>5,59 km</code> (<code>-2,2 °C</code>).</li><li><b>QHAIL máx:</b> <code>4,433 g/kg</code> a <code>3,04 km</code> (<code>+8,5 °C</code>); <b>QRAIN máx:</b> <code>8,298 g/kg</code>.</li></ul></div><figure><img src="figuras/corte_vertical.png" alt="Corte vertical no pico 22:30 UTC"><figcaption>Corte vertical O–L no núcleo de W máx com isotermas de 0, −20 e −40 °C.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s7"><header><div><p class="num">Slide 7/10</p><h2>7/10 — Refletividade Composta (12:00Z vs 22:30Z)</h2></div><p class="tempo">13 a 15 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>08/08 12:00 UTC:</b> máx <b>56,2 dBZ</b> no d03.</li><li><b>Pico 22:30:03 UTC:</b> máx <b>79,87 dBZ</b> a <code>118,1 km</code> SSW de Piraí do Sul, com <code>W = 25,23 m/s</code>.</li></ul></div><figure><img src="figuras/refletividade.png" alt="Refletividade composta d03"><figcaption>REFL_10CM máxima na coluna às 12:00 UTC e às 22:30 UTC.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s8"><header><div><p class="num">Slide 8/10</p><h2>8/10 — Precipitação Acumulada e HAILCAST</h2></div><p class="tempo">15 a 17 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Chuva acumulada (36 h):</b> máx <b>77,19 mm</b> no d03; <b>21,55 mm</b> em Piraí do Sul.</li><li><b>HAILCAST_DIAM_MAX:</b> faixas severas de até <b>28,09 mm</b> no centro-sul do d03 (<code>0,00 mm</code> em Piraí do Sul).</li></ul></div><figure><img src="figuras/chuva_granizo_d03.png" alt="Chuva acumulada e HAILCAST d03"><figcaption>Acumulado total de chuva e diâmetro máximo de granizo no solo.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s9"><header><div><p class="num">Slide 9/10</p><h2>9/10 — Análise Física e Limitações</h2></div><p class="tempo">17 a 19 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Posição:</b> núcleos extremos 118–142 km SW/SSW de Piraí do Sul (sensibilidade ERA5 + relevo).</li><li><b>Acreção e fusão:</b> <code>SLW = 7,70 g/kg</code> alimenta graupel/granizo; fusão abaixo de <code>4,5–5,2 km</code> deixa sobreviver granizo (<code>28,09 mm</code>) apenas nos núcleos mais fortes.</li><li><b>2 momentos &amp; Emanuel:</b> dependência <code>D⁶</code> na refletividade e carga de hidrometeoros reduzindo a flutuabilidade.</li></ul></div><figure><img src="figuras/3d_SLW.png" alt="SLW 3D"><figcaption>Distribuição 3D da água super-resfriada (SLW ≥ 0,20 g/kg).</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s10"><header><div><p class="num">Slide 10/10</p><h2>10/10 — Conclusões e Reprodutibilidade</h2></div><p class="tempo">19 a 20 min</p></header><div class="corpo"><div class="duas"><div><ul><li>Configuração explícita (18/6/2 km) documentada em <a href="RELATORIO_RODADA.md"><code>RELATORIO_RODADA.md</code></a> e namelists versionadas.</li><li>Página interativa em <a href="index.html">index.html</a>, slides em <a href="apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf">PDF</a> e cenas 3D em <code>3d/*.html</code>.</li></ul></div><figure><img src="figuras/3d_QHAIL.png" alt="QHAIL 3D"><figcaption>Núcleo 3D de granizo (QHAIL ≥ 0,10 g/kg) em 22:30 UTC.</figcaption></figure></div></div></section>
+</main>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let i = 0;
+function go(n) {
+  slides[i].hidden = true;
+  i = (n + slides.length) % slides.length;
+  slides[i].hidden = false;
+  document.getElementById('ind').textContent = (i + 1) + ' / ' + slides.length;
+}
+document.getElementById('ant').onclick = () => go(i - 1);
+document.getElementById('prox').onclick = () => go(i + 1);
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(i + 1);
+  if (e.key === 'ArrowLeft') go(i - 1);
+});
+</script>
+</body>
+</html>
