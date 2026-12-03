@@ -1,0 +1,539 @@
+{
+  "20260804_12Z": {
+    "regime": "ESTÁVEL",
+    "station": "83840",
+    "data": "04/08/2026 12Z",
+    "diag": {
+      "p_sfc_hPa": 917.0,
+      "z_sfc_m": 908.0,
+      "t_sfc_C": 15.4,
+      "td_sfc_C": 15.4,
+      "rh_sfc_pct": 100.0,
+      "mixr_sfc_gkg": 12.09,
+      "vp_sfc_hPa": 17.48,
+      "spechum_sfc_gkg": 11.94,
+      "theta_sfc_K": 295.8,
+      "thetae_sfc_K": 330.8,
+      "pw_mm": 12.9,
+      "lcl_p_hPa": 917.0,
+      "lcl_t_C": 15.4,
+      "lcl_ml_p_hPa": 746.0,
+      "lfc_ml_p_hPa": null,
+      "el_ml_p_hPa": 883.1,
+      "sbcape_Jkg": 85.1,
+      "sbcin_Jkg": -200.8,
+      "mucape_Jkg": 90.7,
+      "mucin_Jkg": -191.1,
+      "mu_origin_p_hPa": 916.0,
+      "mu_lfc_p_hPa": 511.1,
+      "mu_el_p_hPa": 421.6,
+      "mlcape_Jkg": 0.0,
+      "mlcin_Jkg": 0.0,
+      "lfc_p_hPa": 506.7,
+      "el_p_hPa": 421.8,
+      "ccl_p_hPa": 808.7,
+      "tc_C": 23.9,
+      "freezing_p_hPa": 602.0,
+      "freezing_z_m": 4411.7,
+      "wetbulb0_p_hPa": 745.3,
+      "lifted_index_K": -0.1,
+      "lifted_index_ml_K": 3.7,
+      "k_index_C": -1.3,
+      "total_totals_C": 43.6,
+      "cross_totals_C": 16.3,
+      "vertical_totals_C": 27.3,
+      "showalter_K": 3.7,
+      "sweat_index": 83.3,
+      "sweat_index_kt": 100.8,
+      "brn": 4.35,
+      "brn_shear_ms": 6.45,
+      "dcape_metpy_Jkg": 730.4,
+      "bulk_shear_0_1km_ms": 8.42,
+      "bulk_shear_0_1km_kt": 16.4,
+      "bulk_shear_0_3km_ms": 10.37,
+      "bulk_shear_0_3km_kt": 20.2,
+      "bulk_shear_0_6km_ms": 13.71,
+      "bulk_shear_0_6km_kt": 26.7,
+      "bunkers_lm_u_ms": 8.99,
+      "bunkers_lm_v_ms": -0.61,
+      "bunkers_rm_u_ms": -2.54,
+      "bunkers_rm_v_ms": -10.2,
+      "mean_wind_u_ms": 3.23,
+      "mean_wind_v_ms": -5.41,
+      "bunkers_lm_spd_kt": 17.5,
+      "bunkers_lm_spd_ms": 9.01,
+      "bunkers_lm_dir_deg": 273.9,
+      "srh_0_1km_lm_m2s2": -78.4,
+      "srh_0_3km_lm_m2s2": -91.5,
+      "srh_0_3km_rm_m2s2": 58.6,
+      "p_level_low": 850.0,
+      "wind_low_spd_kt": 8.0,
+      "wind_low_spd_ms": 4.1,
+      "wind_low_dir_deg": 345.0,
+      "t_low_C": 16.4,
+      "td_low_C": 5.4,
+      "theta_e_low_K": 323.5,
+      "theta_e_max_K": 330.9,
+      "theta_e_max_p_hPa": 916.0,
+      "theta_e_max_mixr_gkg": 11.87,
+      "theta_e_min_mid_K": 311.5,
+      "theta_e_min_mid_p_hPa": 715.0,
+      "emanuel": {
+        "surface_p_hPa": 917.0,
+        "surface_pa_rev_Jkg": 1.1,
+        "surface_pa_pseudo_Jkg": 69.1,
+        "surface_cin_rev_Jkg": 508.7,
+        "surface_cin_pseudo_Jkg": 262.7,
+        "surface_cape_rev_Jkg": -507.6,
+        "surface_cape_pseudo_Jkg": -193.6,
+        "surface_dcape_emanuel_Jkg": 0.0,
+        "max_cape_rev_Jkg": 0.0,
+        "max_cape_rev_p_hPa": 910.0,
+        "max_cape_pseudo_Jkg": 0.0,
+        "max_cape_p_hPa": 900.0,
+        "max_dcape_emanuel_Jkg": 248.4,
+        "max_dcape_p_hPa": 825.0
+      },
+      "indices_wyoming": {
+        "SLAT": {
+          "description": "Station Latitude",
+          "value": -25.51
+        },
+        "SLON": {
+          "description": "Station Longitude",
+          "value": -49.16
+        },
+        "SELV": {
+          "description": "Station Elevation",
+          "value": 908.0
+        },
+        "SHOW": {
+          "description": "Showalter Index",
+          "value": 3.8
+        },
+        "LFVT": {
+          "description": "Virtual Lifted Index",
+          "value": 2.1
+        },
+        "SWET": {
+          "description": "SWEAT Index",
+          "value": 83.3
+        },
+        "KINX": {
+          "description": "K Index",
+          "value": -1.3
+        },
+        "CTOT": {
+          "description": "Cross Totals",
+          "value": 16.3
+        },
+        "VTOT": {
+          "description": "Vertical Totals",
+          "value": 27.3
+        },
+        "TOTL": {
+          "description": "Total Totals",
+          "value": 43.6
+        },
+        "DCAPE": {
+          "description": "Downward CAPE",
+          "value": 730.2
+        },
+        "MUCAPE": {
+          "description": "Most Unstable CAPE",
+          "value": 29.8
+        },
+        "MUCIN": {
+          "description": "Most Unstable CIN",
+          "value": -266.8
+        },
+        "LCLP": {
+          "description": "Lifted Condensation Level",
+          "value": 786.0
+        },
+        "LCLT": {
+          "description": "Temperature of the Lifted Condensation Level",
+          "value": 7.4
+        },
+        "LCLZ": {
+          "description": "Height of the Lifted Condensation Level",
+          "value": 2218.0
+        },
+        "CCLP": {
+          "description": "Convective Condensation Level",
+          "value": 652.2
+        },
+        "CCLT": {
+          "description": "Temperature of the Convective Condensation Level",
+          "value": 4.7
+        },
+        "CCLC": {
+          "description": "Convective Temperature",
+          "value": 33.1
+        },
+        "PWAT": {
+          "description": "Precipitable Water",
+          "value": 12.9
+        }
+      }
+    }
+  },
+  "20260808_00Z": {
+    "regime": "NEUTRA",
+    "station": "83840",
+    "data": "08/08/2026 00Z",
+    "diag": {
+      "p_sfc_hPa": 910.0,
+      "z_sfc_m": 908.0,
+      "t_sfc_C": 16.4,
+      "td_sfc_C": 15.9,
+      "rh_sfc_pct": 96.9,
+      "mixr_sfc_gkg": 12.59,
+      "vp_sfc_hPa": 18.05,
+      "spechum_sfc_gkg": 12.43,
+      "theta_sfc_K": 297.5,
+      "thetae_sfc_K": 334.1,
+      "pw_mm": 25.7,
+      "lcl_p_hPa": 903.2,
+      "lcl_t_C": 15.8,
+      "lcl_ml_p_hPa": 823.7,
+      "lfc_ml_p_hPa": 495.0,
+      "el_ml_p_hPa": 345.4,
+      "sbcape_Jkg": 475.0,
+      "sbcin_Jkg": -36.1,
+      "mucape_Jkg": 475.0,
+      "mucin_Jkg": -36.1,
+      "mu_origin_p_hPa": 910.0,
+      "mu_lfc_p_hPa": 743.2,
+      "mu_el_p_hPa": 297.4,
+      "mlcape_Jkg": 233.4,
+      "mlcin_Jkg": -57.2,
+      "lfc_p_hPa": 743.2,
+      "el_p_hPa": 297.4,
+      "ccl_p_hPa": 845.1,
+      "tc_C": 20.9,
+      "freezing_p_hPa": 641.5,
+      "freezing_z_m": 3815.4,
+      "wetbulb0_p_hPa": 651.2,
+      "lifted_index_K": -0.8,
+      "lifted_index_ml_K": 0.1,
+      "k_index_C": 32.6,
+      "total_totals_C": 47.0,
+      "cross_totals_C": 21.9,
+      "vertical_totals_C": 25.1,
+      "showalter_K": -0.0,
+      "sweat_index": 184.4,
+      "sweat_index_kt": 224.8,
+      "brn": 5.23,
+      "brn_shear_ms": 13.48,
+      "dcape_metpy_Jkg": 659.1,
+      "bulk_shear_0_1km_ms": 5.23,
+      "bulk_shear_0_1km_kt": 10.2,
+      "bulk_shear_0_3km_ms": 22.03,
+      "bulk_shear_0_3km_kt": 42.8,
+      "bulk_shear_0_6km_ms": 34.58,
+      "bulk_shear_0_6km_kt": 67.2,
+      "bunkers_lm_u_ms": 14.64,
+      "bunkers_lm_v_ms": 6.2,
+      "bunkers_rm_u_ms": 17.11,
+      "bunkers_rm_v_ms": -8.6,
+      "mean_wind_u_ms": 15.87,
+      "mean_wind_v_ms": -1.2,
+      "bunkers_lm_spd_kt": 30.9,
+      "bunkers_lm_spd_ms": 15.9,
+      "bunkers_lm_dir_deg": 247.0,
+      "srh_0_1km_lm_m2s2": -85.6,
+      "srh_0_3km_lm_m2s2": -168.6,
+      "srh_0_3km_rm_m2s2": 158.5,
+      "p_level_low": 850.0,
+      "wind_low_spd_kt": 10.1,
+      "wind_low_spd_ms": 5.2,
+      "wind_low_dir_deg": 325.0,
+      "t_low_C": 15.0,
+      "td_low_C": 11.8,
+      "theta_e_low_K": 332.5,
+      "theta_e_max_K": 334.1,
+      "theta_e_max_p_hPa": 910.0,
+      "theta_e_max_mixr_gkg": 12.59,
+      "theta_e_min_mid_K": 317.8,
+      "theta_e_min_mid_p_hPa": 756.0,
+      "emanuel": {
+        "surface_p_hPa": 910.0,
+        "surface_pa_rev_Jkg": 61.7,
+        "surface_pa_pseudo_Jkg": 446.2,
+        "surface_cin_rev_Jkg": 134.0,
+        "surface_cin_pseudo_Jkg": 48.1,
+        "surface_cape_rev_Jkg": -72.3,
+        "surface_cape_pseudo_Jkg": 398.1,
+        "surface_dcape_emanuel_Jkg": 0.0,
+        "max_cape_rev_Jkg": 0.0,
+        "max_cape_rev_p_hPa": 820.0,
+        "max_cape_pseudo_Jkg": 398.1,
+        "max_cape_p_hPa": 910.0,
+        "max_dcape_emanuel_Jkg": 93.4,
+        "max_dcape_p_hPa": 815.0
+      },
+      "indices_wyoming": {
+        "SLAT": {
+          "description": "Station Latitude",
+          "value": -25.51
+        },
+        "SLON": {
+          "description": "Station Longitude",
+          "value": -49.16
+        },
+        "SELV": {
+          "description": "Station Elevation",
+          "value": 908.0
+        },
+        "SHOW": {
+          "description": "Showalter Index",
+          "value": 0.0
+        },
+        "LFVT": {
+          "description": "Virtual Lifted Index",
+          "value": -1.4
+        },
+        "SWET": {
+          "description": "SWEAT Index",
+          "value": 184.3
+        },
+        "KINX": {
+          "description": "K Index",
+          "value": 32.6
+        },
+        "CTOT": {
+          "description": "Cross Totals",
+          "value": 21.9
+        },
+        "VTOT": {
+          "description": "Vertical Totals",
+          "value": 25.1
+        },
+        "TOTL": {
+          "description": "Total Totals",
+          "value": 47.0
+        },
+        "DCAPE": {
+          "description": "Downward CAPE",
+          "value": 658.2
+        },
+        "MUCAPE": {
+          "description": "Most Unstable CAPE",
+          "value": 359.1
+        },
+        "MUCIN": {
+          "description": "Most Unstable CIN",
+          "value": -57.7
+        },
+        "LCLP": {
+          "description": "Lifted Condensation Level",
+          "value": 857.0
+        },
+        "LCLT": {
+          "description": "Temperature of the Lifted Condensation Level",
+          "value": 13.5
+        },
+        "LCLZ": {
+          "description": "Height of the Lifted Condensation Level",
+          "value": 1417.0
+        },
+        "CCLP": {
+          "description": "Convective Condensation Level",
+          "value": 803.0
+        },
+        "CCLT": {
+          "description": "Temperature of the Convective Condensation Level",
+          "value": 12.5
+        },
+        "CCLC": {
+          "description": "Convective Temperature",
+          "value": 22.9
+        },
+        "PWAT": {
+          "description": "Precipitable Water",
+          "value": 25.6
+        }
+      }
+    }
+  },
+  "20260808_12Z": {
+    "regime": "INSTÁVEL",
+    "station": "83840",
+    "data": "08/08/2026 12Z",
+    "diag": {
+      "p_sfc_hPa": 910.0,
+      "z_sfc_m": 908.0,
+      "t_sfc_C": 14.4,
+      "td_sfc_C": 13.8,
+      "rh_sfc_pct": 96.2,
+      "mixr_sfc_gkg": 10.97,
+      "vp_sfc_hPa": 15.77,
+      "spechum_sfc_gkg": 10.85,
+      "theta_sfc_K": 295.4,
+      "thetae_sfc_K": 327.1,
+      "pw_mm": 28.5,
+      "lcl_p_hPa": 901.8,
+      "lcl_t_C": 13.7,
+      "lcl_ml_p_hPa": 857.1,
+      "lfc_ml_p_hPa": 522.3,
+      "el_ml_p_hPa": 336.2,
+      "sbcape_Jkg": 0.0,
+      "sbcin_Jkg": 0.0,
+      "mucape_Jkg": 782.6,
+      "mucin_Jkg": -0.2,
+      "mu_origin_p_hPa": 850.0,
+      "mu_lfc_p_hPa": 728.8,
+      "mu_el_p_hPa": 301.5,
+      "mlcape_Jkg": 244.2,
+      "mlcin_Jkg": -63.6,
+      "lfc_p_hPa": 901.8,
+      "el_p_hPa": 894.3,
+      "ccl_p_hPa": 788.9,
+      "tc_C": 23.5,
+      "freezing_p_hPa": 621.4,
+      "freezing_z_m": 4076.8,
+      "wetbulb0_p_hPa": 669.7,
+      "lifted_index_K": 2.9,
+      "lifted_index_ml_K": -0.7,
+      "k_index_C": 37.5,
+      "total_totals_C": 49.5,
+      "cross_totals_C": 24.6,
+      "vertical_totals_C": 24.9,
+      "showalter_K": -2.8,
+      "sweat_index": 248.1,
+      "sweat_index_kt": 304.1,
+      "brn": 4.45,
+      "brn_shear_ms": 18.75,
+      "dcape_metpy_Jkg": 759.9,
+      "bulk_shear_0_1km_ms": 19.69,
+      "bulk_shear_0_1km_kt": 38.3,
+      "bulk_shear_0_3km_ms": 24.13,
+      "bulk_shear_0_3km_kt": 46.9,
+      "bulk_shear_0_6km_ms": 42.07,
+      "bulk_shear_0_6km_kt": 81.8,
+      "bunkers_lm_u_ms": 17.79,
+      "bunkers_lm_v_ms": 1.81,
+      "bunkers_rm_u_ms": 22.06,
+      "bunkers_rm_v_ms": -12.57,
+      "mean_wind_u_ms": 19.93,
+      "mean_wind_v_ms": -5.38,
+      "bunkers_lm_spd_kt": 34.8,
+      "bunkers_lm_spd_ms": 17.88,
+      "bunkers_lm_dir_deg": 264.2,
+      "srh_0_1km_lm_m2s2": -321.4,
+      "srh_0_3km_lm_m2s2": -402.4,
+      "srh_0_3km_rm_m2s2": -80.6,
+      "p_level_low": 850.0,
+      "wind_low_spd_kt": 25.1,
+      "wind_low_spd_ms": 12.9,
+      "wind_low_dir_deg": 315.0,
+      "t_low_C": 15.2,
+      "td_low_C": 14.9,
+      "theta_e_low_K": 339.6,
+      "theta_e_max_K": 339.6,
+      "theta_e_max_p_hPa": 850.0,
+      "theta_e_max_mixr_gkg": 12.64,
+      "theta_e_min_mid_K": 319.3,
+      "theta_e_min_mid_p_hPa": 591.0,
+      "emanuel": {
+        "surface_p_hPa": 910.0,
+        "surface_pa_rev_Jkg": 0.3,
+        "surface_pa_pseudo_Jkg": 0.4,
+        "surface_cin_rev_Jkg": 0.0,
+        "surface_cin_pseudo_Jkg": 0.0,
+        "surface_cape_rev_Jkg": 0.3,
+        "surface_cape_pseudo_Jkg": 0.4,
+        "surface_dcape_emanuel_Jkg": 0.0,
+        "max_cape_rev_Jkg": 306.7,
+        "max_cape_rev_p_hPa": 850.0,
+        "max_cape_pseudo_Jkg": 771.6,
+        "max_cape_p_hPa": 850.0,
+        "max_dcape_emanuel_Jkg": 7.2,
+        "max_dcape_p_hPa": 815.0
+      },
+      "indices_wyoming": {
+        "SLAT": {
+          "description": "Station Latitude",
+          "value": -25.51
+        },
+        "SLON": {
+          "description": "Station Longitude",
+          "value": -49.16
+        },
+        "SELV": {
+          "description": "Station Elevation",
+          "value": 908.0
+        },
+        "SHOW": {
+          "description": "Showalter Index",
+          "value": -2.8
+        },
+        "LFVT": {
+          "description": "Virtual Lifted Index",
+          "value": 0.1
+        },
+        "SWET": {
+          "description": "SWEAT Index",
+          "value": 248.0
+        },
+        "KINX": {
+          "description": "K Index",
+          "value": 37.5
+        },
+        "CTOT": {
+          "description": "Cross Totals",
+          "value": 24.6
+        },
+        "VTOT": {
+          "description": "Vertical Totals",
+          "value": 24.9
+        },
+        "TOTL": {
+          "description": "Total Totals",
+          "value": 49.5
+        },
+        "DCAPE": {
+          "description": "Downward CAPE",
+          "value": 759.1
+        },
+        "MUCAPE": {
+          "description": "Most Unstable CAPE",
+          "value": 807.8
+        },
+        "MUCIN": {
+          "description": "Most Unstable CIN",
+          "value": -0.3
+        },
+        "LCLP": {
+          "description": "Lifted Condensation Level",
+          "value": 882.0
+        },
+        "LCLT": {
+          "description": "Temperature of the Lifted Condensation Level",
+          "value": 14.0
+        },
+        "LCLZ": {
+          "description": "Height of the Lifted Condensation Level",
+          "value": 1169.0
+        },
+        "CCLP": {
+          "description": "Convective Condensation Level",
+          "value": 803.1
+        },
+        "CCLT": {
+          "description": "Temperature of the Convective Condensation Level",
+          "value": 12.5
+        },
+        "CCLC": {
+          "description": "Convective Temperature",
+          "value": 22.9
+        },
+        "PWAT": {
+          "description": "Precipitable Water",
+          "value": 28.5
+        }
+      }
+    }
+  }
+}
