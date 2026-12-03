@@ -1,40 +1,51 @@
-# Seminário Final (Parte 2): Simulação WRF-ARW 3D — Piraí do Sul / PR (08/08/2026)
+# Seminário Completo (Parte 1 + Parte 2): Piraí do Sul / PR e Planaltos PR/SC (`08/08/2026`)
 
 **Disciplina:** FSC7116 — Meteorologia de Mesoescala (UFSC)  
 **Docente:** Prof. Dr. Reinaldo Haas  
-**Caso estudado:** Piraí do Sul – PR e Santa Catarina (`08/08/2026`, `-24,526°S, -49,949°W`)
+**Caso estudado:** Piraí do Sul – PR e Santa Catarina (`08/08/2026`, `-24,526°S, -49,949°W`)  
+**Estação de Radiossondagem (Parte 1):** Curitiba — Aeroporto Afonso Pena (`SBCT` / WMO `83840`, `-25,51°S, -49,16°W`, `908 m`)
 
 ---
 
 ## Links Principais
 
-- **Página Web (GitHub Pages):** [index.html](index.html)
-- **Apresentação em PDF (10 slides):** [apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf](apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf)
-- **Apresentação em PowerPoint:** [apresentacao/apresentacao_wrf_piraidosul_08ago2026.pptx](apresentacao/apresentacao_wrf_piraidosul_08ago2026.pptx)
+### Parte 1 — Radiossondagens, Diagnóstico Cap. 2 e Algoritmo de Kerry Emanuel (1994)
+- **Página Web Completa da Parte 1:** [apresentacao_parte1.html](apresentacao_parte1.html)
+- **Apresentação 2 — Defesa Oral 20 min (PDF, 10 slides):** [apresentacao/apresentacao_meso_piraidosul_08ago2026.pdf](apresentacao/apresentacao_meso_piraidosul_08ago2026.pdf)
+- **Apresentação 2 — Defesa Oral 20 min (PowerPoint):** [apresentacao/apresentacao_meso_piraidosul_08ago2026.pptx](apresentacao/apresentacao_meso_piraidosul_08ago2026.pptx)
+- **Apresentação 1 — Laboratório e Diagnóstico Físico (PDF, 10 slides):** [apresentacao/apresentacao_parte1_lab_piraidosul_08ago2026.pdf](apresentacao/apresentacao_parte1_lab_piraidosul_08ago2026.pdf)
+- **Apresentação 1 — Laboratório e Diagnóstico Físico (PowerPoint):** [apresentacao/apresentacao_parte1_lab_piraidosul_08ago2026.pptx](apresentacao/apresentacao_parte1_lab_piraidosul_08ago2026.pptx)
+- **Notebook Reprodutível (Jupyter / Colab):** [Seminario_plot_sounding_piraidosul_08ago2026.ipynb](Seminario_plot_sounding_piraidosul_08ago2026.ipynb)
+- **Métricas Auditadas (JSON):** [metpack/metricas_notebook.json](metpack/metricas_notebook.json) e [metpack/metricas.json](metpack/metricas.json)
+
+### Parte 2 — Simulação WRF-ARW 3D (Convecção Explícita 2 km e Hidrometeoros)
+- **Página Web Principal (GitHub Pages):** [index.html](index.html)
+- **Apresentação WRF em PDF (10 slides):** [apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf](apresentacao/apresentacao_wrf_piraidosul_08ago2026.pdf)
+- **Apresentação WRF em PowerPoint:** [apresentacao/apresentacao_wrf_piraidosul_08ago2026.pptx](apresentacao/apresentacao_wrf_piraidosul_08ago2026.pptx)
 - **Apresentação Interativa Web (10 slides):** [apresentacao_parte2.html](apresentacao_parte2.html)
 - **Relatório Técnico da Rodada:** [RELATORIO_RODADA.md](RELATORIO_RODADA.md)
 
 ---
 
-## Resumo da Configuração e Requisitos Atendidos
+## Síntese da Parte 1 — As Três Radiossondagens Reais (`SBCT 83840`)
 
-| Requisito | Configuração Adotada e Verificada |
-| :--- | :--- |
-| **Modelo / Ambiente** | `WRF-ARW V4.6.0` (compilação WRF-Chem executando apenas meteorologia) em `16` núcleos MPI (`4 × 4` tiles) no **VLab/UFSC** (`SUCCESS COMPLETE WRF`) |
-| **Aninhamento e Resolução** | `3` domínios Lambert (`max_dom = 3`, razão `1:3`): `d01 = 18 km` (`82×82`), `d02 = 6 km` (`151×151`), `d03 = 2 km` (`151×169`), `45` níveis até `50 hPa` |
-| **Cumulus** | `cu_physics = 3, 0, 0` (Grell-Freitas apenas no `d01`; **desligado** no `d02` e no `d03` para convecção explícita) |
-| **Janela e Saídas** | `2026-08-07 12:00 UTC` → `2026-08-09 00:00 UTC` (`36 h` totais); `d03` a cada `30 min` (`73` horários); entrada **ERA5** horária |
-| **Microfísica e Diagnósticos** | **Milbrandt-Yau 2 momentos** (`mp_physics = 9`, separa `QGRAUP` e `QHAIL`), `do_radar_ref = 1` (`REFL_10CM`), `hailcast_opt = 0, 0, 1` (`HAILCAST_DIAM_MAX` no `d03`) |
-| **Camada Limite / Superfície / Radiação** | `bl_pbl_physics = 1` (YSU), `sf_sfclay_physics = 1` (MM5), `sf_surface_physics = 2` (Noah LSM), `ra_lw/sw_physics = 4` (RRTMG), passo adaptativo (`target_cfl = 1.2`) |
-| **Visualização 3D** | Isosuperfícies com altura real `z = (PH + PHB) / 9,81`, exagero vertical `3×`, cores e limiares fixos (`figuras/3d_*.png` e `3d/*.html`) |
+| Regime Atmosférico | Data e Hora UTC | MUCAPE / MUCIN (`J/kg`) | Emanuel CAPE Rev / Pseudo (`J/kg`) | PW (`mm`) | K / Showalter | Shear `0–6 km` | SRH `0–3 km` LM |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1. Estável** | `04/08/2026 12Z` | `90,7` (Wyo: `29,8`) / `-191,1` | `0,0` / `0,0` | `12,9` | `-1,3 °C` / `+3,7 K` | `13,7 m/s` (`26,7 kt`) | `-91,5 m²/s²` |
+| **2. Neutra** | `08/08/2026 00Z` | `475,0` (Wyo: `359,1`) / `-29,8` | `0,0` / `398,1` | `25,7` | `32,6 °C` / `0,0 K` | `32,1 m/s` (`62,5 kt`) | `-241,9 m²/s²` |
+| **3. Instável** | `08/08/2026 12Z` | **`782,6`** (Wyo: **`807,8`**) / **`0,0`** | **`306,7` / `771,6`** | **`28,5`** | **`37,5 °C` / `-2,8 K`** | **`42,1 m/s` (`81,8 kt`)** | **`-402,4 m²/s²`** |
 
 ---
 
-## Síntese Quantitativa Auditada (`d03`, 2 km)
+## Resumo da Parte 2 — Simulação WRF-ARW (`d03`, 2 km)
 
-- **Horário Alvo (`2026-08-08 12:00 UTC`):** `REFL_10CM` máxima de **`56,2 dBZ`** no `d03`.
-- **Pico de Intensidade (`2026-08-08 22:30:03 UTC`):** `REFL_10CM` máxima de **`79,87 dBZ`** (`118,1 km` SSW de Piraí do Sul) e corrente ascendente máxima `W = 25,23 m/s` (`24,97 m/s` no centro de massa, a `142,4 km` WSW).
-- **Superfície (`36 h` no `d03`):** chuva acumulada máxima de **`77,19 mm`** (`21,55 mm` em Piraí do Sul) e **`HAILCAST_DIAM_MAX` até `28,09 mm`** nas células severas do centro-sul do domínio (`0,00 mm` em Piraí do Sul).
+| Requisito | Configuração Adotada e Verificada |
+| :--- | :--- |
+| **Modelo / Ambiente** | `WRF-ARW V4.6.0` em `16` núcleos MPI (`4 × 4` tiles) no **VLab/UFSC** (`SUCCESS COMPLETE WRF`) |
+| **Aninhamento e Resolução** | `3` domínios Lambert (`max_dom = 3`, razão `1:3`): `d01 = 18 km` (`82×82`), `d02 = 6 km` (`151×151`), `d03 = 2 km` (`151×169`), `45` níveis até `50 hPa` |
+| **Cumulus e Microfísica** | `cu_physics = 3, 0, 0` (explícita em `d02`/`d03`); **Milbrandt-Yau 2 momentos** (`mp_physics = 9`), `do_radar_ref = 1`, `hailcast_opt = 0, 0, 1` |
+| **Janela e Saídas** | `2026-08-07 12:00 UTC` → `2026-08-09 00:00 UTC` (`36 h`); `d03` a cada `30 min` (`73` horários); entrada **ERA5** horária |
+| **Destaques no `d03`** | `REFL_10CM` máx = **`79,87 dBZ`** (`22:30Z`), `W` máx = **`25,23 m/s`**, chuva máx = **`77,19 mm`** (`21,55 mm` em Piraí do Sul) e `HAILCAST` máx = **`28,09 mm`** |
 
 | Hidrometeoro | Máximo (`g/kg`) | Altura real `z` (`km`) | Temperatura (`°C`) | Pressão (`hPa`) | Limiar 3D (`g/kg`) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -45,29 +56,3 @@
 | Graupel (`QGRAUP`) | `8,778` | `12,08` | `-49,6` | `207,5` | `0,50` |
 | Granizo (`QHAIL`) | `4,433` | `3,04` | `+8,5` | `704,1` | `0,10` |
 | Água Super-resfriada (`SLW`) | `7,697` | `5,59` | `-2,2` | `512,7` | `0,20` |
-
----
-
-## Estrutura do Repositório
-
-```text
-.
-├── README.md                                          # Visão geral, requisitos, resultados e links
-├── RELATORIO_RODADA.md                                # Relatório técnico completo da rodada r1
-├── index.html                                         # Página pública GitHub Pages (figuras, tabelas e 3D)
-├── apresentacao_parte2.html                           # Apresentação interativa em 10 slides (Web)
-├── wps/namelist.wps                                   # Configuração dos domínios WPS (18 / 6 / 2 km)
-├── rodadas/r1_piraidosul_08ago2026/
-│   └── namelist.input                                 # Configuração física e dinâmica WRF-ARW V4.6.0
-├── scripts/
-│   └── gerar_apresentacao_wrf_piraidosul_08ago2026.py # Gerador dos slides PPTX
-├── figuras/                                           # 13 PNGs (domínios, série, refletividade, chuva/HAILCAST, corte e 8 cenas 3D)
-├── 3d/                                                # 8 cenas interativas Plotly Isosurface (HTML < 6,5 MB)
-├── dados/
-│   ├── metricas_wrf_piraidosul_08ago2026.json         # Métricas auditadas do wrfout_d03
-│   └── tabela_maximos.csv                             # Tabela de máximos, alturas, T e P por hidrometeoro
-├── sessoes/README.md                                  # Documentação técnica das cenas 3D
-└── apresentacao/
-    ├── apresentacao_wrf_piraidosul_08ago2026.pdf      # Slides oficiais em PDF (10 páginas)
-    └── apresentacao_wrf_piraidosul_08ago2026.pptx     # Slides oficiais em PowerPoint
-```
