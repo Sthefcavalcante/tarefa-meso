@@ -21,7 +21,8 @@ CORTE_EMANUEL = False
 
 for regime, est, (a, m, d, h) in CASOS:
     rotulo = f'{regime}: {est} {d:02d}/{m:02d}/{a:04d} {h:02d}Z'
-    pasta = f'emanuel_{a:04d}{m:02d}{d:02d}_{h:02d}'
+    # as saídas ficam dentro de metpack/, e não na pasta de onde o notebook é executado
+    pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), f'emanuel_{a:04d}{m:02d}{d:02d}_{h:02d}')
     os.makedirs(pasta, exist_ok=True)
     data, header, status, fonte = getsounding_wyoming(est, a, m, d, h, pasta_saida=pasta)
     if status != 1:
